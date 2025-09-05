@@ -1,0 +1,19 @@
+import requests
+
+from constant import REQEST_HEADER
+
+# input_address="https://cloud-i18n.bytedance.net/megatron/jobs/application_1754375468997_1779681/sg"
+# url = input_address+"?region=sg&x-resource-account=i18n&x-bc-region-id=bytedance"
+# params={}
+# response = requests.get(url, headers=REQEST_HEADER, params=params)
+
+application_id="application_1754375468997_1779681"
+url="https://dataleap-fission.tiktok-row.net/fission/api/v2/tags?assetId=105135594&businessLineId=4"
+params={}
+
+# HEADER = {"x-bcgw-tenant-id": "bytedance", "x-bcgw-vregion": 'sg','x-jwt-token':'eyJhbGciOiJSUzI1NiIsImtpZCI6IiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJwYWFzLnBhc3Nwb3J0LmF1dGgiLCJleHAiOjE3NTQ2NDY0NTYsImlhdCI6MTc1NDY0Mjc5NiwidXNlcm5hbWUiOiJ6aG9uZ3poZW5rYWkuYnZxaCIsInR5cGUiOiJwZXJzb25fYWNjb3VudCIsInJlZ2lvbiI6ImkxOG4iLCJ0cnVzdGVkIjp0cnVlLCJ1dWlkIjoiZGZjNGQzOTQtYWVmMy00ZDQxLTkyNDctMjQxYmIzZGU1MGM2Iiwic2l0ZSI6ImkxOG4iLCJieXRlY2xvdWRfdGVuYW50X2lkIjoiYnl0ZWRhbmNlIiwiYnl0ZWNsb3VkX3RlbmFudF9pZF9vcmciOiJieXRlZGFuY2UiLCJzY29wZSI6ImJ5dGVkYW5jZSIsInNlcXVlbmNlIjoiUkQiLCJvcmdhbml6YXRpb24iOiJEYXRhLeaVsOaNruW5s-WPsC3ms5tUaWtUb2vmlbDmja5CUC1UaWtUb2siLCJ3b3JrX2NvdW50cnkiOiJDSE4iLCJhdmF0YXJfdXJsIjoiaHR0cHM6Ly9zMS1pbWZpbGUuZmVpc2h1Y2RuLmNvbS9zdGF0aWMtcmVzb3VyY2UvdjEvdjNfMDBvbV85YTIxM2VhMS1kNWIzLTQzMzQtOTMzZi0zYzhiZmYyM2JjZWd-P2ltYWdlX3NpemU9bm9vcFx1MDAyNmN1dF90eXBlPVx1MDAyNnF1YWxpdHk9XHUwMDI2Zm9ybWF0PXBuZ1x1MDAyNnN0aWNrZXJfZm9ybWF0PS53ZWJwIiwiZW1haWwiOiJ6aG9uZ3poZW5rYWkuYnZxaEBieXRlZGFuY2UuY29tIiwiZW1wbG95ZWVfaWQiOjY4MDIyODksIm5ld19lbXBsb3llZV9pZCI6NjgwMjI4OSwib2dfbGltaXQiOiJsaW1pdCJ9.JGicHhDeSlFUhayH-k6OiXzvrz475PAm9EosprFx1j6xGcanWVqP2MzZ8hDKBo252Kz5t7P4a1yP943xuz50lrMVCiNLue0Z16PUOD3gFutw5iPCM78X4yfMs9GNhds8IIJ_O0NOB8KaesYVFP-fdUgdPgObp18kefRoP8ehj7U'}
+
+
+response = requests.get(url, headers=REQEST_HEADER, params=params)
+
+print(response.text)
